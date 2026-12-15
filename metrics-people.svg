@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="102" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="136" class="">
     <defs>
         <style/>
     </defs>
@@ -11,10 +11,12 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                     </svg>
-                    1 follower
+                    3 followers
                 </h2>
                 <div class="row">
                     <section class="people">
+                        <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEEUlEQVR4nGP4TwPAMGroAITpsSOHK0pLW5qanj9//u7t20sXzl+/euXXz5/kG3r2zGlLU1MzI2MjfUN7GxszQwMLI2NXJ4dpk/q/f/tGjqGfP30KCfAz1tXR19bWUVbyMNNUkZaUkZLW1dZyd3bYvX0byYb+/fu3uKBQQ0nJQEvD19ZoerrL6a6w9lgbN1NNCxMTGwuLkvwCXIHAgMvQ/fv262hoy0lJW2oqLS10f7Mw7ef60rdrKxcV+VvrqBpq61iZmj178pQ0Q/Nzc1UVldJ8LLfX+79dmv53T8P/A53/j0/9sKF+fp67hqy0trr67Vu3SDO0qaHB18F0aX3sptb4R6ur/5+f9f/K/P9Xljze3LO+KSHB09LUwODZUxJd+vjRo/QI98UNCSemZhzoTX6wvOznwYlnpuUenFKwq6+gryRxYm8PLr0MuCR+fPnYW5m+vj6yI9FtTXX4q8U5fw9Nujc7pz3ZZ0Fx2Kae/BNHDpFs6LN9y3f1ZN5dkPdhbeXXddUfl+T/2db+c1P7xy3d7zY2nZlddmNOLcmGfrp6aHdH4rPVlf/3df7c2vJuedXfo3O/bej8f3z+730Tz84se7OulWRDf3/7fGZO2dUl5b92tb5eWnG6M/HyxKzbU4v/7530ZUv7xUX1Xy/tIdnQ//////rx7diCikcLcx/Ny3+3tOzb6taP6zpeL6+5vqj88aUj///+IcfQ////n9u9ZFtnxMqSwP154WeKErcVx21ujj4yr+r3LwoKlLfPHy2tDTnaF3ukKu5MdeqJztSDE1NundmPXxcDfuk3T+7MKg/a1h56Y07qgwW5F6anLWtI+PHtC0WG3jm9a19P5OQsl/Zk+540l4lZ3gf60+/fukKmoR8+fMzJzNm1ffvNtQ1np0Svq/ZZXup7fVbGtbVdGemprc1tP378INbQv3//HjxwKDE+UVRQjI+Tf9Kkqd+/fHy+p//RgsR3q/M+HJ1/+9KxmOhoDhZOBRnF7s7u9+/f4zP0w4cPE/sn6mnrcbBycrJx8XDw8nLyOzi7f/7y5ceP7+fWT7q6e+GbJ7ePHdxuaGjCzszBxsTOxsQmLCCSl5N39epVdEMfPnxYWV4pLiLBycbJwcrBwcrBycYJNpRPXU3z+JlT7969jbM0CzYzPnZw2/JlC2Wk5DlYONmZ2dmY2dlZONhZODhYOD1cPTdv3Aw1dGL/JAEeQW52bi42LoihIEWsnNzsPLycfIJ8QqvWrTh67FCAtaWDjubyRTOmT5/Ew8HLycYFNg5kKAcrJwSxs3B4e3jfvXOXwdLUkpudh5uDh4udm5MN5HGIudzs3LycIMdW11btO7gzw88zOzJ42+ZVCQkJYJVcYFPYOVg5udi4ICIgxMpVVVEFAMqtMzRVfGTqAAAAAElFTkSuQmCC" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAABwUGAgMI/8QALhAAAQMDAgQDCAMAAAAAAAAAAQIDBAAFEQYxBxITISJhcRQVIzNBUYGxUpGi/8QAFwEBAQEBAAAAAAAAAAAAAAAAAwUEBv/EACARAAEDBAIDAAAAAAAAAAAAAAEAAgMEBRESEzEhQYH/2gAMAwEAAhEDEQA/AOf+nSBoXRbM6H7fdAvkc+S2Djt/M1B6V0+/qC9MQI5QgrytSlbISNzTBJItIt6G3GpMJ8FplTLZQQpHbkwSd9vWtVzqiG8TPfa6e2ws35JfiF9W2r3bcXGsDwHBIGM/UH+qg+nS/wASNLyVNOzerH6jbaC6yM5RnODz7HOCKLelTWubeLR3YRXKNol3j6KSOG9ucZlP3JDi23G/htKH3O/r2/dXK8GRcZbDs1BkBlJ6Yaw2hBPYkd88/wCcVTLpfJGmtNR1wGmFqXlRLoJ758iKo0viXqKQClt2NG82mRn/AFmok7nTSFxVQzQ07Q0tykzifd1M6eDU66uEqPhY8IU5+AAT+qC5NxkvvKW2S2jYJB2rCY+9MdMmW848+4cqWtWSa0UsTnxjAKi1NRzu8DAX/9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAABgQFBwH/xAAqEAABBAECBQMEAwAAAAAAAAABAgMEEQUAIQYSEzFBIlFhByNxoTJDwf/EABUBAQEAAAAAAAAAAAAAAAAAAAQF/8QAHxEAAgEFAQADAAAAAAAAAAAAAQIAAwQREiETMUFR/9oADAMBAAIRAxEAPwDVM/PaE8Nu5PNRo7KU27DjhbfN39R6ainYj2FamoKVRm/sodlWo042buyTufyP3otDzDiskXhMbS0p2y0WeqaBAoKsEfkg0dPcEp45qa0+05yJbQ427doPOSSPggj9jUqlQZ0bc4Mr3imgVQiV0XiJh3ICEWTv/YBsTdD476iZzi1jETRGdjqU5yBauyuUnxepUl/Ev5GewhUF5xuy62lQLjfiyL2F6thjIT5K1xGlG+W+X22/zTvOqUGjQvpb+nV5j9+4F4zx2Oxz5eqS8ohS2wHyyzHPMB6qo1ZuvVftWmXAWUTlMOFKX1Hk7KJSUEjwSDuLo18aB8RXEixnG1EvPUrqq/k2o0kqSR2NE799c+nMuUjBzsqZchchS1sJQ44VNtpSTRSk+fk3oVIspOxzmWLi33tyWOSDwzR83joTQdyKYLTs9DdJcLYsbe/jVRKyc1h3pRQhKECiVp3UfJ7aJcGcZZnOqy7c+QkpjP8AIjpoCNuUbGtAOJPqHnWcs60wuO2hFJAS33+TZ76WtVhwSGtIH5n/2Q==" width="28" height="28" alt="" />
                     </section>
                 </div>
@@ -24,10 +26,11 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                     </svg>
-                    0 followed
+                    1 followed
                 </h2>
                 <div class="row">
                     <section class="people">
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAABwUGAgMI/8QALhAAAQMDAgQDCAMAAAAAAAAAAQIDBAAFEQYxBxITISJhcRQVIzNBUYGxUpGi/8QAFwEBAQEBAAAAAAAAAAAAAAAAAwUEBv/EACARAAEDBAIDAAAAAAAAAAAAAAEAAgMEBRESEzEhQYH/2gAMAwEAAhEDEQA/AOf+nSBoXRbM6H7fdAvkc+S2Djt/M1B6V0+/qC9MQI5QgrytSlbISNzTBJItIt6G3GpMJ8FplTLZQQpHbkwSd9vWtVzqiG8TPfa6e2ws35JfiF9W2r3bcXGsDwHBIGM/UH+qg+nS/wASNLyVNOzerH6jbaC6yM5RnODz7HOCKLelTWubeLR3YRXKNol3j6KSOG9ucZlP3JDi23G/htKH3O/r2/dXK8GRcZbDs1BkBlJ6Yaw2hBPYkd88/wCcVTLpfJGmtNR1wGmFqXlRLoJ758iKo0viXqKQClt2NG82mRn/AFmok7nTSFxVQzQ07Q0tykzifd1M6eDU66uEqPhY8IU5+AAT+qC5NxkvvKW2S2jYJB2rCY+9MdMmW848+4cqWtWSa0UsTnxjAKi1NRzu8DAX/9k=" width="28" height="28" alt="" />
                     </section>
                 </div>
             </section>
